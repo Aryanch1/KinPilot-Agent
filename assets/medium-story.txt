@@ -1,0 +1,29 @@
+Title: I Built KinPilot, a Family Assistant That Refuses to Pretend It Called Your Dad
+
+Subtitle: Birthdays, gift ideas, shared tasks and call cadence in plain words. It remembers. It never sends, calls or buys anything.
+
+Body:
+
+Most family apps want to act for you. They want to send the message, place the order, book the thing. I wanted the opposite. I wanted an assistant that remembers my family well and stays honest about the line between remembering and acting.
+
+So today I built KinPilot, a Jarvis like family helper. You speak in plain words. It plans the step, uses its tools, verifies the result against what it stored, and reports back.
+
+You add people the way you would say them out loud. Add member Maya sister birthday March 14 1998. KinPilot saves her, tells you the next birthday is in 75 days, and tells you she is turning 29. If you add the same person twice, it refuses the duplicate. If you give a birthday it cannot read, it refuses and saves nothing. Honest refusal beats a quiet wrong date every time.
+
+Birthdays come back soonest first with real countdowns. Gift ideas live per person with budgets, and the open total is checked against a budget you asked it to remember. Shared tasks can be assigned to a family member, and KinPilot says plainly that no message was sent. That sentence matters to me. The tool should never let you believe a human was told something when nobody was.
+
+My favourite part is staying in touch. Log called, messaged or visited. Then ask who should I call. Anyone past your remembered cadence, 14 days by default, is listed with the longest silence first. It is a small feature. It is also the whole point. Families rarely drift apart in one big moment. They drift in quiet weeks nobody counted.
+
+The safety gates are the same as every agent in this family. Preference memory can be viewed and cleared. Clearing memory, deleting all members and deleting all events wait in an approval inbox with risk labels, a plain consequence line, approve, edit, reject and snooze actions, and expiry after 48 hours. Nothing destructive happens on a single casual command.
+
+Gemini governs general questions when a key is present, and the key lives only in an environment variable on desktop or pasted into the app on mobile. With no working key, KinPilot says plainly that it is in offline demo mode, and every local family tool still works. I tested that fallback with a fake key on purpose. It fell back honestly instead of pretending.
+
+Here is the honest learning from today. The hardest part was not the birthday maths. It was deciding what the agent must refuse to claim. Every reply that touches another human now states what did not happen. Nothing was bought. No message was sent. That one habit makes the whole tool trustworthy.
+
+KinPilot runs as a Windows desktop app, an Android app, and on the web from the same engine. 26 Python tests and 17 JavaScript tests pass, covering members, birthdays, events, gifts, tasks, call cadence, notes, important dates, memory, approvals, reminders, follow ups and the daily briefing.
+
+The code is public here: https://github.com/Aryanch1/KinPilot-Agent
+
+If you build family tools, I would love your suggestions. What would you trust an assistant to remember about your family, and where would you draw the line?
+
+Follow along for more. Your support helps me bring you more builds every day.
