@@ -35,7 +35,7 @@ class KinPilotApp:
 
         tk.Label(root, text="KinPilot", font=("Segoe UI", 26, "bold"),
                  bg=BG, fg=INK).pack(anchor="w", padx=20, pady=(16, 0))
-        tk.Label(root, text=Your family helper. Birthdays, events, gifts and "
+        tk.Label(root, text="Your family helper. Birthdays, events, gifts and "
                             "shared tasks, in plain words. It never sends or buys anything.",
                  font=("Segoe UI", 11), bg=BG, fg=MUTED).pack(anchor="w", padx=20)
         mode = "Gemini live" if os.environ.get("GEMINI_API_KEY") else "Offline demo mode (no Gemini key)"
