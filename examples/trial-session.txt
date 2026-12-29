@@ -1,0 +1,121 @@
+you> add member Maya sister birthday 1998-03-14
+[offline demo mode] plan: Add member Maya
+Added Maya (sister). Maya: March 14 (in 75 days, 2027-03-14), turning 29.
+
+you> add member Dad birthday January 5, 1965
+[offline demo mode] plan: Add member Dad
+Added Dad. Dad: January 5 (in 7 days, 2027-01-05), turning 62.
+
+you> add member Mom birthday January 20
+[offline demo mode] plan: Add member Mom
+Added Mom. Mom: January 20 (in 22 days, 2027-01-20).
+
+you> add member Maya cousin
+[offline demo mode] plan: Add member Maya
+Maya is already in your family list. Nothing was duplicated.
+
+you> birthdays
+[offline demo mode] plan: List upcoming birthdays
+Upcoming birthdays, soonest first:
+- Dad: January 5 (in 7 days, 2027-01-05), turning 62
+- Mom: January 20 (in 22 days, 2027-01-20)
+- Maya: March 14 (in 75 days, 2027-03-14), turning 29
+
+you> add event family dinner on 2027-01-05
+[offline demo mode] plan: Add event family dinner
+Saved event: family dinner on 2027-01-05 (in 7 days).
+
+you> gift idea for Maya sketchbook budget 40
+[offline demo mode] plan: Gift idea for Maya
+Saved gift idea #1 for Maya: sketchbook with budget 40. Nothing was bought.
+
+you> gift idea for Dad chess set budget 60
+[offline demo mode] plan: Gift idea for Dad
+Saved gift idea #2 for Dad: chess set with budget 60. Nothing was bought.
+
+you> remember gift budget is 150
+[offline demo mode] plan: Save a preference
+Remembered: gift budget is 150.
+
+you> gift budget
+[offline demo mode] plan: Show gift budget
+Open gift ideas: 2 (2 with a budget)
+Open gift budget total: 100
+Remembered gift budget: 150 (50 left)
+
+you> assign task buy flowers to Maya
+[offline demo mode] plan: Assign a shared task
+Task #1 assigned to Maya: buy flowers. No message was sent.
+
+you> tasks
+[offline demo mode] plan: List shared tasks
+Open shared tasks:
+- #1 buy flowers (Maya)
+
+you> note for Maya likes jasmine tea
+[offline demo mode] plan: Note for Maya
+Saved note for Maya: likes jasmine tea
+
+you> called Maya
+[offline demo mode] plan: Log called with Maya
+Logged: you called Maya today (2026-12-29).
+
+you> who should I call
+[offline demo mode] plan: Who to call
+Worth a call (cadence 14 days):
+- Dad: no contact logged yet
+- Mom: no contact logged yet
+
+you> important date parents anniversary 2015-06-20
+[offline demo mode] plan: Add an important date
+Saved important date: parents anniversary (2015-06-20). It repeats every year.
+
+you> important dates
+[offline demo mode] plan: List important dates
+Important dates, soonest first:
+- parents anniversary: 2027-06-20 (in 173 days), 12 years since 2015-06-20
+
+you> remind me tomorrow to call Dad
+[offline demo mode] plan: Add a reminder
+Reminder #1 set for 2026-12-30: call Dad.
+
+you> follow up on school forms
+[offline demo mode] plan: Track a follow up
+Tracking follow up #1: school forms. It stays open until you resolve it.
+
+you> delete all members
+[offline demo mode] plan: Approval needed: delete all family members
+Approval #1 needed before I delete all family members. Risk: high. All 3 saved members will be removed. Say approve 1 or reject 1. It expires in 48 hours.
+
+you> reject 1
+[offline demo mode] plan: Reject approval
+Rejected #1 (delete all family members). Nothing was deleted.
+
+you> members
+[offline demo mode] plan: List family members
+Family members (3):
+- Maya (sister)
+  Maya: March 14 (in 75 days, 2027-03-14), turning 29
+- Dad
+  Dad: January 5 (in 7 days, 2027-01-05), turning 62
+- Mom
+  Mom: January 20 (in 22 days, 2027-01-20)
+
+you> briefing
+[offline demo mode] plan: Daily family briefing
+Family briefing for 2026-12-29:
+Members saved: 3
+Birthdays in the next 30 days:
+- Dad: January 5 (in 7 days, 2027-01-05), turning 62
+- Mom: January 20 (in 22 days, 2027-01-20)
+Next events:
+- 2027-01-05 family dinner
+Open shared tasks: 1
+Worth a call: Dad, Mom
+Open follow ups: 1
+
+you> what is the capital of France
+[offline demo mode] plan: Offline demo mode
+Offline demo mode: no working Gemini key is set, so I cannot answer general questions live. Every local family tool still works. Say help for commands, or set GEMINI_API_KEY in the environment for live Gemini answers.
+
+you> voice
